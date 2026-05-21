@@ -1,0 +1,14 @@
+{
+  "events": [
+    { "id": 1, "ts": "2026-05-18", "product": "Rina-S", "indication": "PROC", "region": "EU", "type": "HTA", "severity": "high", "title": "NICE issues positive draft guidance for ADC class in PROC", "detail": "Signals ~£42k/QALY threshold tolerance; supports premium anchor." },
+    { "id": 2, "ts": "2026-05-15", "product": "Rina-S", "indication": "EC", "region": "USA", "type": "RWE", "severity": "med", "title": "Real-world ORR 38% in pretreated EC published in JCO", "detail": "Strengthens RWE pillar; supports payer-acceptance uplift." },
+    { "id": 3, "ts": "2026-05-12", "product": "Peto", "indication": "mHNSCC", "region": "USA", "type": "Competitor", "severity": "high", "title": "Competitor 1 announces PDUFA delay for rival bispecific", "detail": "Opens 6-month window for Peto premium positioning." },
+    { "id": 4, "ts": "2026-05-09", "product": "Peto", "indication": "mHNSCC", "region": "EU", "type": "HTA", "severity": "med", "title": "G-BA grants 'considerable' added benefit in 2L mHNSCC", "detail": "Materially improves AMNOG negotiation leverage." },
+    { "id": 5, "ts": "2026-05-05", "product": "Rina-S", "indication": "PROC", "region": "USA", "type": "Biosimilar", "severity": "low", "title": "No biosimilar threat within 7-year LOE horizon", "detail": "ADC manufacturing complexity preserves exclusivity." },
+    { "id": 6, "ts": "2026-05-02", "product": "Peto", "indication": "mHNSCC", "region": "EU", "type": "Contracting", "severity": "med", "title": "AIFA signals openness to managed-entry agreement", "detail": "Pay-for-response model viable; lowers Pricing-pillar risk." },
+    { "id": 7, "ts": "2026-04-28", "product": "Rina-S", "indication": "EC", "region": "EU", "type": "Competitor", "severity": "high", "title": "Pipeline Y posts negative Phase 3 readout in EC", "detail": "Removes a key comparator; supports Rina-S Evidence pillar." },
+    { "id": 8, "ts": "2026-04-22", "product": "Rina-S", "indication": "PROC", "region": "USA", "type": "Contracting", "severity": "med", "title": "Top-3 PBM publishes outcomes-based formulary RFP", "detail": "OBA pathway preferred over flat rebate; aligns with Top-3 option #2." },
+    { "id": 9, "ts": "2026-04-19", "product": "Peto", "indication": "mHNSCC", "region": "USA", "type": "RWE", "severity": "med", "title": "Community-oncology RWE shows 28% PFS gain vs SOC", "detail": "Reduces ICER uncertainty; supports premium-anchor option." },
+    { "id": 10, "ts": "2026-04-14", "product": "Rina-S", "indication": "EC", "region": "EU", "type": "HTA", "severity": "low", "title": "HAS requests additional comparator analysis", "detail": "Manageable; 6-week delay to French reimbursement timeline." }
+  ]
+}
